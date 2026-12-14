@@ -111,8 +111,8 @@ The processor separates data flow, state storage, timing, and external memory ac
 ### 1. Clone the Repository
 
 ```bash
-git clone [https://github.com/mehrishisarthak/8085-microprocessor-digital.git](https://github.com/mehrishisarthak/8085-microprocessor-digital.git)
-cd 8085-microprocessor-digital
+git clone [https://github.com/mehrishisarthak/8085-microprocessor-digital.git](https://github.com/mehrishisarthak/digital_8085.git)
+cd digital_8085
 ```
 
 ### 2. Run in Digital GUI
